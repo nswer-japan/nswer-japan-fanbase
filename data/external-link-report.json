@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T08:59:23Z",
-  "startedAt": "2026-12-01T08:59:21Z",
-  "elapsedSeconds": 1.98,
+  "generatedAt": "2026-12-08T06:28:08Z",
+  "startedAt": "2026-12-08T06:28:06Z",
+  "elapsedSeconds": 2.29,
   "summary": {
     "checked": 31,
-    "ok": 27,
-    "warning": 3,
+    "ok": 29,
+    "warning": 1,
     "broken": 1,
     "hosts": 14
   },
@@ -20,11 +20,11 @@
       "broken": 1
     },
     {
-      "key": "x",
-      "label": "X",
-      "checked": 3,
+      "key": "instagram",
+      "label": "Instagram",
+      "checked": 1,
       "ok": 0,
-      "warning": 3,
+      "warning": 1,
       "broken": 0
     },
     {
@@ -32,14 +32,6 @@
       "label": "analytics.google.com",
       "checked": 10,
       "ok": 10,
-      "warning": 0,
-      "broken": 0
-    },
-    {
-      "key": "instagram",
-      "label": "Instagram",
-      "checked": 1,
-      "ok": 1,
       "warning": 0,
       "broken": 0
     },
@@ -56,6 +48,14 @@
       "label": "TikTok",
       "checked": 1,
       "ok": 1,
+      "warning": 0,
+      "broken": 0
+    },
+    {
+      "key": "x",
+      "label": "X",
+      "checked": 3,
+      "ok": 3,
       "warning": 0,
       "broken": 0
     },
@@ -98,61 +98,25 @@
       ]
     },
     {
-      "url": "https://x.com/JYPJAPAN_NMIXX",
-      "normalizedUrl": "https://x.com/JYPJAPAN_NMIXX",
-      "finalUrl": "https://x.com/JYPJAPAN_NMIXX",
-      "service": "X",
-      "serviceKey": "x",
+      "url": "https://www.instagram.com/nmixx_official/",
+      "normalizedUrl": "https://www.instagram.com/nmixx_official",
+      "finalUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fnmixx_official&is_from_rle",
+      "service": "Instagram",
+      "serviceKey": "instagram",
       "status": "warning",
-      "httpStatus": 403,
-      "message": "HTTP 403（自動確認が制限されています）",
+      "httpStatus": 429,
+      "message": "HTTP 429（自動確認が制限されています）",
       "method": "http-get",
       "sources": [
         {
           "file": "data/official-links.json",
-          "line": 36,
-          "label": "NMIXX Japan X"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/NMIXX_official",
-      "normalizedUrl": "https://x.com/NMIXX_official",
-      "finalUrl": "https://x.com/NMIXX_official",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "warning",
-      "httpStatus": 403,
-      "message": "HTTP 403（自動確認が制限されています）",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/official-links.json",
-          "line": 10,
-          "label": "NMIXX Official X"
+          "line": 49,
+          "label": "Instagram"
         },
         {
           "file": "index.html",
           "line": 153,
-          "label": "Official X"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/WE_NMIXX",
-      "normalizedUrl": "https://x.com/WE_NMIXX",
-      "finalUrl": "https://x.com/WE_NMIXX",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "warning",
-      "httpStatus": 403,
-      "message": "HTTP 403（自動確認が制限されています）",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/official-links.json",
-          "line": 23,
-          "label": "WE NMIXX"
+          "label": "Instagram"
         }
       ]
     },
@@ -171,29 +135,6 @@
           "file": "analytics.html",
           "line": 62,
           "label": "Google Analyticsを開く ↗"
-        }
-      ]
-    },
-    {
-      "url": "https://www.instagram.com/nmixx_official/",
-      "normalizedUrl": "https://www.instagram.com/nmixx_official",
-      "finalUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fnmixx_official&is_from_rle",
-      "service": "Instagram",
-      "serviceKey": "instagram",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/official-links.json",
-          "line": 49,
-          "label": "Instagram"
-        },
-        {
-          "file": "index.html",
-          "line": 153,
-          "label": "Instagram"
         }
       ]
     },
@@ -417,6 +358,65 @@
           "file": "music-show-wins.html",
           "line": 89,
           "label": "受賞・アンコール記事を見る ↗"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/JYPJAPAN_NMIXX",
+      "normalizedUrl": "https://x.com/JYPJAPAN_NMIXX",
+      "finalUrl": "https://x.com/JYPJAPAN_NMIXX",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/official-links.json",
+          "line": 36,
+          "label": "NMIXX Japan X"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/NMIXX_official",
+      "normalizedUrl": "https://x.com/NMIXX_official",
+      "finalUrl": "https://x.com/NMIXX_official",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/official-links.json",
+          "line": 10,
+          "label": "NMIXX Official X"
+        },
+        {
+          "file": "index.html",
+          "line": 153,
+          "label": "Official X"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/WE_NMIXX",
+      "normalizedUrl": "https://x.com/WE_NMIXX",
+      "finalUrl": "https://x.com/WE_NMIXX",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/official-links.json",
+          "line": 23,
+          "label": "WE NMIXX"
         }
       ]
     },
