@@ -217,6 +217,27 @@
   };
   registerPwa();
 
+  const currentPage=(location.pathname.split('/').pop()||'index.html').toLowerCase();
+  document.querySelectorAll('.nav-links a, #mobileMenu a').forEach(link=>{
+    const href=(link.getAttribute('href')||'').split(/[?#]/)[0].split('/').pop()?.toLowerCase();
+    if(href&&href===currentPage)link.setAttribute('aria-current','page');
+  });
+  if(document.body&&!document.querySelector('.nswer-back-to-top')){
+    const backToTop=document.createElement('button');
+    backToTop.type='button';
+    backToTop.className='nswer-back-to-top';
+    backToTop.textContent='\u2191';
+    backToTop.setAttribute('aria-label','ページの先頭へ戻る');
+    backToTop.addEventListener('click',()=>{
+      const reduce=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+    });
+    document.body.appendChild(backToTop);
+    const syncBackToTop=()=>backToTop.classList.toggle('is-visible',window.scrollY>600);
+    window.addEventListener('scroll',syncBackToTop,{passive:true});
+    syncBackToTop();
+  }
+
   document.querySelectorAll('[data-year]').forEach(element=>element.textContent=new Date().getFullYear());
   favoriteApi.bind();shareApi.bind();
   document.addEventListener('nswer:content-rendered',()=>{favoriteApi.bind();shareApi.bind();});

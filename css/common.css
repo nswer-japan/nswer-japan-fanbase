@@ -1867,3 +1867,15 @@ body.page-about .member-profile-card[data-member="kyujin"]{--chip:#ff6f7d}
 .article-content-image img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border-radius:14px}
 .article-content-image figcaption{margin:10px 4px 0;color:var(--muted);font-size:.92rem;line-height:1.65}
 @media(max-width:640px){.article-content-image{margin:22px -4px;padding:8px;border-radius:16px}.article-content-image img{border-radius:10px}.article-content-image figcaption{margin:8px 4px 2px;font-size:.84rem}}
+/* ==== Readability & navigation improvements (2026-12-09) ==== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.nav-links>a[aria-current="page"]{color:var(--pink);text-decoration:underline;text-underline-offset:6px}
+#mobileMenu a{display:flex;align-items:center;min-height:44px}
+#mobileMenu a[aria-current="page"]{color:var(--pink);font-weight:800}
+.nswer-back-to-top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:900;width:44px;height:44px;border-radius:999px;border:1px solid var(--border);background:var(--card2);color:var(--text);font-size:20px;line-height:1;cursor:pointer;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s ease,transform .25s ease,visibility .25s}
+.nswer-back-to-top.is-visible{opacity:1;visibility:visible;transform:none}
+.nswer-back-to-top:hover{color:var(--pink)}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
