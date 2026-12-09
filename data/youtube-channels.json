@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:55:49.006Z",
+  "generatedAt": "2026-12-09T11:28:49.203Z",
   "source": "youtube-public-channel-tabs",
   "collectionMode": "complete-public-tab-archive",
   "requestedSyncMode": "recent",
@@ -43,13 +43,30 @@
       "url": "https://www.youtube.com/@NMIXXOfficial",
       "description": "NMIXX公式YouTubeチャンネルの動画、ショート、ライブ配信。",
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnUAyD4t2LkvW68YrDh7fDg",
-      "totalVideos": 2058,
+      "totalVideos": 2060,
       "typeCounts": {
-        "video": 746,
-        "short": 1067,
+        "video": 747,
+        "short": 1068,
         "live": 245
       },
       "videos": [
+        {
+          "videoId": "y1D01V1Q1VM",
+          "title": "Cheers to Barcelona with tears ˖ ࣪⊹🍷 | Barcelona Vlog, Traveling, Honey Cod, Sangria, Churros, Go...",
+          "url": "https://www.youtube.com/watch?v=y1D01V1Q1VM",
+          "thumbnail": "https://i.ytimg.com/vi/y1D01V1Q1VM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQw90ksTMI33nToK28HuSoBfgNrA",
+          "publishedAt": "2026-12-09T09:00:00.000Z",
+          "dateAccuracy": "exact",
+          "videoType": "video",
+          "categoryLabel": "動画",
+          "sourceTypes": [
+            "video"
+          ],
+          "duration": 1865,
+          "liveStatus": "not_live",
+          "channelKey": "nmixx",
+          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
+        },
         {
           "videoId": "tduXcD9fXXI",
           "title": "Monthly 5️⃣☀️1️⃣ #44 AAA is over",
@@ -72,7 +89,7 @@
           "title": "NMIXX(엔믹스) “Hot ’n Unbothered & 휙 (WHIP)” Recording Behind | Recording MIXX",
           "url": "https://www.youtube.com/watch?v=qAfgq2eavrI",
           "thumbnail": "https://i.ytimg.com/vi/qAfgq2eavrI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB0Ezm3YZw96UJwvik08LlFnPS3ng",
-          "publishedAt": "2026-12-05T00:00:00.000Z",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
           "dateAccuracy": "exact",
           "videoType": "video",
           "categoryLabel": "動画",
@@ -89,7 +106,7 @@
           "title": "Can't Live Without Gummies ꒰𖦹ˊᯅˋ𖦹꒱ 🍬 | May's Gummy Review Video",
           "url": "https://www.youtube.com/watch?v=byMvPslDt6U",
           "thumbnail": "https://i.ytimg.com/vi/byMvPslDt6U/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD3E5IXNgxfyWdubozGme_WV1d-Ng",
-          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
           "dateAccuracy": "exact",
           "videoType": "video",
           "categoryLabel": "動画",
@@ -106,7 +123,7 @@
           "title": "NMIXX(엔믹스) “RudE TaLK & 너는 달 (Sing to the Moon) (LILY, HAEWON)” Recording Behind | Recording MIXX",
           "url": "https://www.youtube.com/watch?v=eEhPJafbXqw",
           "thumbnail": "https://i.ytimg.com/vi/eEhPJafbXqw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTmAPATlK9Kh12ZRuI9d_zc0na6A",
-          "publishedAt": "2026-11-28T00:00:00.000Z",
+          "publishedAt": "2026-11-27T00:00:00.000Z",
           "dateAccuracy": "exact",
           "videoType": "video",
           "categoryLabel": "動画",
@@ -114,40 +131,6 @@
             "video"
           ],
           "duration": 1712,
-          "liveStatus": "not_live",
-          "channelKey": "nmixx",
-          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
-        },
-        {
-          "videoId": "9H56b4Dg56Y",
-          "title": "Sullyoon's short but sweet day⭐ | NMIXX Sullyoon rest vlog | MIXX Log",
-          "url": "https://www.youtube.com/watch?v=9H56b4Dg56Y",
-          "thumbnail": "https://i.ytimg.com/vi/9H56b4Dg56Y/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBpvYLnf2qNBkI8mVjLETR9KXsfhQ",
-          "publishedAt": "2026-11-26T00:00:00.000Z",
-          "dateAccuracy": "exact",
-          "videoType": "video",
-          "categoryLabel": "動画",
-          "sourceTypes": [
-            "video"
-          ],
-          "duration": 511,
-          "liveStatus": "not_live",
-          "channelKey": "nmixx",
-          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
-        },
-        {
-          "videoId": "9FoJ_cr0750",
-          "title": "Maximum Joy Overload Today ٩(ˊᗜˋ*)وᰔ | 2026 The Fact Music Awards Behind-the-Scenes | Day MIXX",
-          "url": "https://www.youtube.com/watch?v=9FoJ_cr0750",
-          "thumbnail": "https://i.ytimg.com/vi/9FoJ_cr0750/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnBZ2hGmNtwzXdKTg_REGwPjp9tw",
-          "publishedAt": "2026-11-25T00:00:00.000Z",
-          "dateAccuracy": "exact",
-          "videoType": "video",
-          "categoryLabel": "動画",
-          "sourceTypes": [
-            "video"
-          ],
-          "duration": 745,
           "liveStatus": "not_live",
           "channelKey": "nmixx",
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
@@ -170,18 +153,18 @@
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
         },
         {
-          "videoId": "xyqG1l8pNh4",
-          "title": "˚₊‧꒰ა Our wishes come true ໒꒱ ‧₊˚ | 'Strange Muse' Music Show Week 2 Behind the Scenes | Day MIXX",
-          "url": "https://www.youtube.com/watch?v=xyqG1l8pNh4",
-          "thumbnail": "https://i.ytimg.com/vi/xyqG1l8pNh4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACBk-KPr_AAUcR7xGjm_2NnAzfsA",
-          "publishedAt": "2026-11-18T00:00:00.000Z",
+          "videoId": "9H56b4Dg56Y",
+          "title": "Sullyoon's short but sweet day⭐ | NMIXX Sullyoon rest vlog | MIXX Log",
+          "url": "https://www.youtube.com/watch?v=9H56b4Dg56Y",
+          "thumbnail": "https://i.ytimg.com/vi/9H56b4Dg56Y/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBpvYLnf2qNBkI8mVjLETR9KXsfhQ",
+          "publishedAt": "2026-11-25T00:00:00.000Z",
           "dateAccuracy": "exact",
           "videoType": "video",
           "categoryLabel": "動画",
           "sourceTypes": [
             "video"
           ],
-          "duration": 1217,
+          "duration": 511,
           "liveStatus": "not_live",
           "channelKey": "nmixx",
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
@@ -200,6 +183,23 @@
           ],
           "duration": 5916,
           "liveStatus": "was_live",
+          "channelKey": "nmixx",
+          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
+        },
+        {
+          "videoId": "9FoJ_cr0750",
+          "title": "Maximum Joy Overload Today ٩(ˊᗜˋ*)وᰔ | 2026 The Fact Music Awards Behind-the-Scenes | Day MIXX",
+          "url": "https://www.youtube.com/watch?v=9FoJ_cr0750",
+          "thumbnail": "https://i.ytimg.com/vi/9FoJ_cr0750/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnBZ2hGmNtwzXdKTg_REGwPjp9tw",
+          "publishedAt": "2026-11-18T00:00:00.000Z",
+          "dateAccuracy": "exact",
+          "videoType": "video",
+          "categoryLabel": "動画",
+          "sourceTypes": [
+            "video"
+          ],
+          "duration": 745,
+          "liveStatus": "not_live",
           "channelKey": "nmixx",
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
         },
@@ -255,10 +255,10 @@
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
         },
         {
-          "videoId": "yiXhwYIcdOI",
-          "title": "A Surprise Birthday Party for Lily, Planned by Lilys | HBD LILY🌻",
-          "url": "https://www.youtube.com/watch?v=yiXhwYIcdOI",
-          "thumbnail": "https://i.ytimg.com/vi/yiXhwYIcdOI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAyuMOmN9DUudGe8mwtOzn2KWKE-g",
+          "videoId": "xyqG1l8pNh4",
+          "title": "˚₊‧꒰ა Our wishes come true ໒꒱ ‧₊˚ | 'Strange Muse' Music Show Week 2 Behind the Scenes | Day MIXX",
+          "url": "https://www.youtube.com/watch?v=xyqG1l8pNh4",
+          "thumbnail": "https://i.ytimg.com/vi/xyqG1l8pNh4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACBk-KPr_AAUcR7xGjm_2NnAzfsA",
           "publishedAt": "2026-11-11T00:00:00.000Z",
           "dateAccuracy": "exact",
           "videoType": "video",
@@ -266,24 +266,7 @@
           "sourceTypes": [
             "video"
           ],
-          "duration": 639,
-          "liveStatus": "not_live",
-          "channelKey": "nmixx",
-          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
-        },
-        {
-          "videoId": "zWwHG_SoT-0",
-          "title": "'태연 - Melt Away' Covered by NMIXX LILY | 릴코딩",
-          "url": "https://www.youtube.com/watch?v=zWwHG_SoT-0",
-          "thumbnail": "https://i.ytimg.com/vi/zWwHG_SoT-0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBu2puPcyBqVfI0kGGlP1ND9EgVag",
-          "publishedAt": "2026-11-09T00:00:00.000Z",
-          "dateAccuracy": "exact",
-          "videoType": "video",
-          "categoryLabel": "動画",
-          "sourceTypes": [
-            "video"
-          ],
-          "duration": 205,
+          "duration": 1217,
           "liveStatus": "not_live",
           "channelKey": "nmixx",
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
@@ -420,6 +403,23 @@
             "video"
           ],
           "duration": 763,
+          "liveStatus": "not_live",
+          "channelKey": "nmixx",
+          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
+        },
+        {
+          "videoId": "yiXhwYIcdOI",
+          "title": "A Surprise Birthday Party for Lily, Planned by Lilys | HBD LILY🌻",
+          "url": "https://www.youtube.com/watch?v=yiXhwYIcdOI",
+          "thumbnail": "https://i.ytimg.com/vi/yiXhwYIcdOI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAyuMOmN9DUudGe8mwtOzn2KWKE-g",
+          "publishedAt": "2026-11-09T00:00:00.000Z",
+          "dateAccuracy": "exact",
+          "videoType": "video",
+          "categoryLabel": "動画",
+          "sourceTypes": [
+            "video"
+          ],
+          "duration": 639,
           "liveStatus": "not_live",
           "channelKey": "nmixx",
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
@@ -935,6 +935,23 @@
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
         },
         {
+          "videoId": "zWwHG_SoT-0",
+          "title": "'태연 - Melt Away' Covered by NMIXX LILY | 릴코딩",
+          "url": "https://www.youtube.com/watch?v=zWwHG_SoT-0",
+          "thumbnail": "https://i.ytimg.com/vi/zWwHG_SoT-0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBu2puPcyBqVfI0kGGlP1ND9EgVag",
+          "publishedAt": "2026-10-09T00:00:00.000Z",
+          "dateAccuracy": "exact",
+          "videoType": "video",
+          "categoryLabel": "動画",
+          "sourceTypes": [
+            "video"
+          ],
+          "duration": 205,
+          "liveStatus": "not_live",
+          "channelKey": "nmixx",
+          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
+        },
+        {
           "videoId": "vbLFvszOeUQ",
           "title": "A showdown for the ticket to head home🔥 | Grand Plan to Leave Work for Chuseok🏠 | PICK NMIXX",
           "url": "https://www.youtube.com/watch?v=vbLFvszOeUQ",
@@ -1117,23 +1134,6 @@
             "video"
           ],
           "duration": 691,
-          "liveStatus": "not_live",
-          "channelKey": "nmixx",
-          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
-        },
-        {
-          "videoId": "Igf-WyPoJwc",
-          "title": "Please look forward to more in the future Forever~🎀 | NMIXX MAKE UP FOR EVER Ad Behind the Scenes...",
-          "url": "https://www.youtube.com/watch?v=Igf-WyPoJwc",
-          "thumbnail": "https://i.ytimg.com/vi/Igf-WyPoJwc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBv2tziNlzy2QUaFFTp0BxQ-8Ko3Q",
-          "publishedAt": "2026-10-09T00:00:00.000Z",
-          "dateAccuracy": "exact",
-          "videoType": "video",
-          "categoryLabel": "動画",
-          "sourceTypes": [
-            "video"
-          ],
-          "duration": 838,
           "liveStatus": "not_live",
           "channelKey": "nmixx",
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
@@ -1355,6 +1355,23 @@
             "video"
           ],
           "duration": 66,
+          "liveStatus": "not_live",
+          "channelKey": "nmixx",
+          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
+        },
+        {
+          "videoId": "Igf-WyPoJwc",
+          "title": "Please look forward to more in the future Forever~🎀 | NMIXX MAKE UP FOR EVER Ad Behind the Scenes...",
+          "url": "https://www.youtube.com/watch?v=Igf-WyPoJwc",
+          "thumbnail": "https://i.ytimg.com/vi/Igf-WyPoJwc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBv2tziNlzy2QUaFFTp0BxQ-8Ko3Q",
+          "publishedAt": "2026-09-09T00:00:00.000Z",
+          "dateAccuracy": "exact",
+          "videoType": "video",
+          "categoryLabel": "動画",
+          "sourceTypes": [
+            "video"
+          ],
+          "duration": 838,
           "liveStatus": "not_live",
           "channelKey": "nmixx",
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
@@ -1666,23 +1683,6 @@
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
         },
         {
-          "videoId": "CcEWWiI8ZMM",
-          "title": "Xbox Game Pass with SULLYOON and BAE, Game Pass again today",
-          "url": "https://www.youtube.com/watch?v=CcEWWiI8ZMM",
-          "thumbnail": "https://i.ytimg.com/vi/CcEWWiI8ZMM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA1lE8uIY3CgmjWpEfaZNHLjoB9ww",
-          "publishedAt": "2026-08-09T00:00:00.000Z",
-          "dateAccuracy": "exact",
-          "videoType": "video",
-          "categoryLabel": "動画",
-          "sourceTypes": [
-            "video"
-          ],
-          "duration": 332,
-          "liveStatus": "not_live",
-          "channelKey": "nmixx",
-          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
-        },
-        {
           "videoId": "gJ-pfLX7-2A",
           "title": "˚₊‧꒰ა Victory Fairy Jiwoo’s First Pitch ⚾️ ໒꒱ ‧₊˚ | Jiwoo Doosan Bears First Pitch Behind the Sce...",
           "url": "https://www.youtube.com/watch?v=gJ-pfLX7-2A",
@@ -1696,23 +1696,6 @@
           ],
           "duration": 357,
           "liveStatus": "not_live",
-          "channelKey": "nmixx",
-          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
-        },
-        {
-          "videoId": "8UZteVE-QTE",
-          "title": "Honestly, Seol Yoon's stream is the best.",
-          "url": "https://www.youtube.com/watch?v=8UZteVE-QTE",
-          "thumbnail": "https://i.ytimg.com/vi/8UZteVE-QTE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD3Bp37TzFq8dZOcJLB5_eblzJBJw",
-          "publishedAt": "2026-07-09T00:00:00.000Z",
-          "dateAccuracy": "exact",
-          "videoType": "live",
-          "categoryLabel": "ライブ",
-          "sourceTypes": [
-            "live"
-          ],
-          "duration": 1545,
-          "liveStatus": "was_live",
           "channelKey": "nmixx",
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
         },
@@ -1955,6 +1938,23 @@
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
         },
         {
+          "videoId": "CcEWWiI8ZMM",
+          "title": "Xbox Game Pass with SULLYOON and BAE, Game Pass again today",
+          "url": "https://www.youtube.com/watch?v=CcEWWiI8ZMM",
+          "thumbnail": "https://i.ytimg.com/vi/CcEWWiI8ZMM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA1lE8uIY3CgmjWpEfaZNHLjoB9ww",
+          "publishedAt": "2026-07-09T00:00:00.000Z",
+          "dateAccuracy": "exact",
+          "videoType": "video",
+          "categoryLabel": "動画",
+          "sourceTypes": [
+            "video"
+          ],
+          "duration": 332,
+          "liveStatus": "not_live",
+          "channelKey": "nmixx",
+          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
+        },
+        {
           "videoId": "aoLuObUibMU",
           "title": "[🐱] HAPPY KYUJIN DAY",
           "url": "https://www.youtube.com/watch?v=aoLuObUibMU",
@@ -2138,6 +2138,23 @@
           ],
           "duration": 96,
           "liveStatus": "not_live",
+          "channelKey": "nmixx",
+          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
+        },
+        {
+          "videoId": "8UZteVE-QTE",
+          "title": "Honestly, Seol Yoon's stream is the best.",
+          "url": "https://www.youtube.com/watch?v=8UZteVE-QTE",
+          "thumbnail": "https://i.ytimg.com/vi/8UZteVE-QTE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD3Bp37TzFq8dZOcJLB5_eblzJBJw",
+          "publishedAt": "2026-06-09T00:00:00.000Z",
+          "dateAccuracy": "exact",
+          "videoType": "live",
+          "categoryLabel": "ライブ",
+          "sourceTypes": [
+            "live"
+          ],
+          "duration": 1545,
+          "liveStatus": "was_live",
           "channelKey": "nmixx",
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
         },
@@ -3672,23 +3689,6 @@
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
         },
         {
-          "videoId": "FhLcWKNDSjM",
-          "title": "So excited to be in Sydney🐨.ᐟ.ᐟ | 2025 K-Content Planet Behind | Day MIXX",
-          "url": "https://www.youtube.com/watch?v=FhLcWKNDSjM",
-          "thumbnail": "https://i.ytimg.com/vi/FhLcWKNDSjM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCtAw-SMXzOdNKdc_rSYQSzS9tIBw",
-          "publishedAt": "2026-02-09T00:00:00.000Z",
-          "dateAccuracy": "exact",
-          "videoType": "video",
-          "categoryLabel": "動画",
-          "sourceTypes": [
-            "video"
-          ],
-          "duration": 1140,
-          "liveStatus": "not_live",
-          "channelKey": "nmixx",
-          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
-        },
-        {
           "videoId": "A7ZK_0L2cug",
           "title": "Wearing Pajamas and Having a Lazy Day Today💤 | Haewon DOSEE Ad Behind the Scenes | Day MIXX",
           "url": "https://www.youtube.com/watch?v=A7ZK_0L2cug",
@@ -3769,23 +3769,6 @@
             "live"
           ],
           "duration": 6787,
-          "liveStatus": "was_live",
-          "channelKey": "nmixx",
-          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
-        },
-        {
-          "videoId": "5UZaznH5gM0",
-          "title": "Bae Jinsol's sleep-inducing live stream #10  My first live stream since our first solo concert!! ...",
-          "url": "https://www.youtube.com/watch?v=5UZaznH5gM0",
-          "thumbnail": "https://i.ytimg.com/vi/5UZaznH5gM0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAM39ZAwfuBqwhbCLmu2PYKggnMiQ",
-          "publishedAt": "2026-01-09T00:00:00.000Z",
-          "dateAccuracy": "exact",
-          "videoType": "live",
-          "categoryLabel": "ライブ",
-          "sourceTypes": [
-            "live"
-          ],
-          "duration": 3031,
           "liveStatus": "was_live",
           "channelKey": "nmixx",
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
@@ -4046,19 +4029,19 @@
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
         },
         {
-          "videoId": "MbYnSWXPEjM",
-          "title": "Sleep-Inducing Bae Jin-sol Live #10: Why She Was Able to Come Back",
-          "url": "https://www.youtube.com/watch?v=MbYnSWXPEjM",
-          "thumbnail": "https://i.ytimg.com/vi/MbYnSWXPEjM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTJNUki5lYREGMLeYfMDP_mw5pxg",
+          "videoId": "FhLcWKNDSjM",
+          "title": "So excited to be in Sydney🐨.ᐟ.ᐟ | 2025 K-Content Planet Behind | Day MIXX",
+          "url": "https://www.youtube.com/watch?v=FhLcWKNDSjM",
+          "thumbnail": "https://i.ytimg.com/vi/FhLcWKNDSjM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCtAw-SMXzOdNKdc_rSYQSzS9tIBw",
           "publishedAt": "2026-01-09T00:00:00.000Z",
           "dateAccuracy": "exact",
-          "videoType": "live",
-          "categoryLabel": "ライブ",
+          "videoType": "video",
+          "categoryLabel": "動画",
           "sourceTypes": [
-            "live"
+            "video"
           ],
-          "duration": 1850,
-          "liveStatus": "was_live",
+          "duration": 1140,
+          "liveStatus": "not_live",
           "channelKey": "nmixx",
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
         },
@@ -4449,6 +4432,23 @@
             "live"
           ],
           "duration": 6586,
+          "liveStatus": "was_live",
+          "channelKey": "nmixx",
+          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
+        },
+        {
+          "videoId": "5UZaznH5gM0",
+          "title": "Bae Jinsol's sleep-inducing live stream #10  My first live stream since our first solo concert!! ...",
+          "url": "https://www.youtube.com/watch?v=5UZaznH5gM0",
+          "thumbnail": "https://i.ytimg.com/vi/5UZaznH5gM0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAM39ZAwfuBqwhbCLmu2PYKggnMiQ",
+          "publishedAt": "2025-12-09T00:00:00.000Z",
+          "dateAccuracy": "exact",
+          "videoType": "live",
+          "categoryLabel": "ライブ",
+          "sourceTypes": [
+            "live"
+          ],
+          "duration": 3031,
           "liveStatus": "was_live",
           "channelKey": "nmixx",
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
@@ -5708,6 +5708,23 @@
           ],
           "duration": 1100,
           "liveStatus": "not_live",
+          "channelKey": "nmixx",
+          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
+        },
+        {
+          "videoId": "MbYnSWXPEjM",
+          "title": "Sleep-Inducing Bae Jin-sol Live #10: Why She Was Able to Come Back",
+          "url": "https://www.youtube.com/watch?v=MbYnSWXPEjM",
+          "thumbnail": "https://i.ytimg.com/vi/MbYnSWXPEjM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTJNUki5lYREGMLeYfMDP_mw5pxg",
+          "publishedAt": "2025-12-09T00:00:00.000Z",
+          "dateAccuracy": "exact",
+          "videoType": "live",
+          "categoryLabel": "ライブ",
+          "sourceTypes": [
+            "live"
+          ],
+          "duration": 1850,
+          "liveStatus": "was_live",
           "channelKey": "nmixx",
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
         },
@@ -19332,7 +19349,7 @@
           "videoId": "F3cdEyyGwlM",
           "title": "#긴소원 수어 챌린지 #NMIXX #BAE 'Celebrate it'은 BSL(영국수어), '초를 불어'는 IS(국제수화)로 전 세계 사람들이 함께 즐길 수 있도록 표현해봤어요!",
           "url": "https://www.youtube.com/watch?v=F3cdEyyGwlM",
-          "thumbnail": "https://i.ytimg.com/vi/F3cdEyyGwlM/oar3.jpg?sqp=-oaymwEgCJUDEOAESFWQAgHyq4qpAw8IARUAAIhCcAHAAQbIAQE=&rs=AOn4CLDIFElKt0KRfak4oh-fgM9BdsLJ8Q",
+          "thumbnail": "https://i.ytimg.com/vi/F3cdEyyGwlM/oar2.jpg?sqp=-oaymwEgCJUDEOAESFWQAgHyq4qpAw8IARUAAIhCcAHAAQbIAQE=&rs=AOn4CLBndQhDpJaNU4RTStWv1piZkAmpRw",
           "publishedAt": "",
           "dateAccuracy": "unknown",
           "videoType": "short",
@@ -27611,7 +27628,7 @@
           "videoId": "kqnfRNH6GoE",
           "title": "Me and my bestie #NMIXX #엔믹스 #BAE #JIWOO",
           "url": "https://www.youtube.com/watch?v=kqnfRNH6GoE",
-          "thumbnail": "https://i.ytimg.com/vi/kqnfRNH6GoE/oar2.jpg?sqp=-oaymwEgCJUDEOAESFWQAgHyq4qpAw8IARUAAIhCcAHAAQbIAQE=&rs=AOn4CLBa5yVac83YY55fCi-LRL_J4y0tQg",
+          "thumbnail": "https://i.ytimg.com/vi/kqnfRNH6GoE/oar1.jpg?sqp=-oaymwEgCJUDEOAESFWQAgHyq4qpAw8IARUAAIhCcAHAAQbIAQE=&rs=AOn4CLDpswRdNaHl7ak-AhTCTaLk6tg_vA",
           "publishedAt": "",
           "dateAccuracy": "unknown",
           "videoType": "short",
@@ -30906,6 +30923,23 @@
           "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
         },
         {
+          "videoId": "VIx3t3omz8U",
+          "title": "We ate 🥄 #NMIXX #LILY #SULLYOON",
+          "url": "https://www.youtube.com/watch?v=VIx3t3omz8U",
+          "thumbnail": "https://i.ytimg.com/vi/VIx3t3omz8U/oardefault.jpg?sqp=-oaymwEgCJUDEOAESFWQAgHyq4qpAw8IARUAAIhCcAHAAQbIAQE=&rs=AOn4CLAMQ-6OORAnHZqaFoPmIcT4LbBhRg",
+          "publishedAt": "",
+          "dateAccuracy": "unknown",
+          "videoType": "short",
+          "categoryLabel": "ショート",
+          "sourceTypes": [
+            "short"
+          ],
+          "duration": 0,
+          "liveStatus": "not_live",
+          "channelKey": "nmixx",
+          "channelId": "UCnUAyD4t2LkvW68YrDh7fDg"
+        },
+        {
           "videoId": "qOdwxPva_2o",
           "title": "We can figure it out…❤️‍🩹 #NMIXX #엔믹스 #규진 #KYUJIN #BlueValentine #BlueValentineChallenge",
           "url": "https://www.youtube.com/watch?v=qOdwxPva_2o",
@@ -32218,7 +32252,7 @@
           "videoId": "cf_snKXNW-s",
           "title": "뀨냥이 깨우기 #NMIXX #JIWOO #KYUJIN #HeavySerenade #HeavySerenadeChallenge",
           "url": "https://www.youtube.com/watch?v=cf_snKXNW-s",
-          "thumbnail": "https://i.ytimg.com/vi/cf_snKXNW-s/oar3.jpg?sqp=-oaymwEgCJUDEOAESFWQAgHyq4qpAw8IARUAAIhCcAHAAQbIAQE=&rs=AOn4CLCie2K5MZcKf8XvCtBOwtXHVldSIw",
+          "thumbnail": "https://i.ytimg.com/vi/cf_snKXNW-s/oar1.jpg?sqp=-oaymwEgCJUDEOAESFWQAgHyq4qpAw8IARUAAIhCcAHAAQbIAQE=&rs=AOn4CLDGeORDENBnAsBq5nlLxIXh98paPA",
           "publishedAt": "",
           "dateAccuracy": "unknown",
           "videoType": "short",
@@ -32354,7 +32388,7 @@
           "videoId": "dW4ckgk4xnw",
           "title": "너무 더워 ☀️ #NMIXX #엔믹스 #릴리 #LILY",
           "url": "https://www.youtube.com/watch?v=dW4ckgk4xnw",
-          "thumbnail": "https://i.ytimg.com/vi/dW4ckgk4xnw/oar2.jpg?sqp=-oaymwEgCJUDEOAESFWQAgHyq4qpAw8IARUAAIhCcAHAAQbIAQE=&rs=AOn4CLDZtDWtvZGcaBxfVPFLpIYFOY9o9A",
+          "thumbnail": "https://i.ytimg.com/vi/dW4ckgk4xnw/oar1.jpg?sqp=-oaymwEgCJUDEOAESFWQAgHyq4qpAw8IARUAAIhCcAHAAQbIAQE=&rs=AOn4CLCmJHz2Kn5rUWzGVAYYgCvs83JXTw",
           "publishedAt": "",
           "dateAccuracy": "unknown",
           "videoType": "short",
