@@ -66,6 +66,18 @@
       "source": "JYP公式お知らせ",
       "use": "Cautionジャケット"
     },
+    "assets/discography/n-mixx.jpg": {
+      "source": "Apple Music 配信アートワーク",
+      "use": "N=MIXXジャケット"
+    },
+    "assets/discography/a-christmas-voyage.jpg": {
+      "source": "Apple Music 配信アートワーク",
+      "use": "A Christmas Voyageジャケット"
+    },
+    "assets/discography/strange-muse.jpg": {
+      "source": "Apple Music 配信アートワーク",
+      "use": "Strange Museジャケット"
+    },
     "assets/news/zero-frontier-tour.jpg": {
       "source": "NMIXX日本公式サイト",
       "use": "ZERO FRONTIER IN JAPAN公演ニュース"
