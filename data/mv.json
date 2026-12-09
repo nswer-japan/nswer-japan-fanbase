@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-26T20:39:42+09:00",
+  "generatedAt": "2026-12-09T15:24:01+09:00",
   "source": "repository-json",
   "youtubeGeneratedAt": "2026-07-26T03:00:00+09:00",
   "years": [
@@ -10,8 +10,8 @@
     "2022"
   ],
   "stats": {
-    "total": 11,
-    "official": 11,
+    "total": 13,
+    "official": 13,
     "special": 0,
     "autoDetected": 0,
     "excluded": 0
@@ -212,6 +212,42 @@
       "type": "official",
       "note": "",
       "order": 110,
+      "autoDetected": false,
+      "source": "repository"
+    },
+    {
+      "videoId": "roHWN9fL2SM",
+      "anchor": "mv-birthday-wish",
+      "title": "Birthday Wish",
+      "sourceTitle": "NMIXX(엔믹스) “긴 소원 (Birthday Wish)” M/V",
+      "url": "https://www.youtube.com/watch?v=roHWN9fL2SM",
+      "thumbnail": "",
+      "date": "2026-10-19",
+      "year": "2026",
+      "publishedAt": "2026-10-19T00:00:00+09:00",
+      "kind": "MUSIC VIDEO",
+      "badge": "M/V",
+      "type": "official",
+      "note": "",
+      "order": 120,
+      "autoDetected": false,
+      "source": "repository"
+    },
+    {
+      "videoId": "jwlSPAfyjgQ",
+      "anchor": "mv-birthday-wish-japanese",
+      "title": "Birthday Wish -Japanese ver.-",
+      "sourceTitle": "NMIXX「Birthday Wish -Japanese ver.-」Music Video",
+      "url": "https://www.youtube.com/watch?v=jwlSPAfyjgQ",
+      "thumbnail": "",
+      "date": "2026-12-09",
+      "year": "2026",
+      "publishedAt": "2026-12-09T00:00:00+09:00",
+      "kind": "MUSIC VIDEO",
+      "badge": "M/V",
+      "type": "official",
+      "note": "",
+      "order": 130,
       "autoDetected": false,
       "source": "repository"
     }

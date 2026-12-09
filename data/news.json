@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-08-02T09:10:00+09:00",
+  "generatedAt": "2026-12-09T15:24:01+09:00",
   "source": "repository-json",
   "news": [
+    {
+      "slug": "n-mixx-japan-debut-release",
+      "date": "2026.12.09",
+      "category": "release",
+      "label": "RELEASE",
+      "title": "日本デビューベストアルバム『N=MIXX』リリース",
+      "text": "NMIXXが日本デビューベストアルバム『N=MIXX』で日本正式デビュー。リード曲「Birthday Wish -Japanese ver.-」のMVも公開されました。",
+      "image": "assets/news/n-mixx-store-benefits-info.png",
+      "sourceLink": "discography.html#n-mixx",
+      "sourceLabel": "作品情報を見る"
+    },
+    {
+      "slug": "a-christmas-voyage-release",
+      "date": "2026.12.07",
+      "category": "release",
+      "label": "RELEASE",
+      "title": "Winter Special Album『A Christmas Voyage』リリース",
+      "text": "デジタルアルバム『A Christmas Voyage』（Winter Special Album）をリリース。初期楽曲のReboot Ver.など全6曲を収録しています。",
+      "image": "assets/discography/funky-glitter-christmas.jpg",
+      "sourceLink": "discography.html#a-christmas-voyage",
+      "sourceLabel": "作品情報を見る"
+    },
+    {
+      "slug": "aaa-2026-three-crowns",
+      "date": "2026.12.06",
+      "category": "record",
+      "label": "記録",
+      "title": "「AAA 2026」で大賞含む3冠達成",
+      "text": "高雄で開催された「Asia Artist Awards 2026」で、Performance of the Year（大賞）、Popularity Award、Best Vocal Performanceの3冠を達成しました。",
+      "image": "assets/group/nmixx-group-wide.jpg",
+      "sourceLink": "https://x.com/NMIXX_official",
+      "sourceLabel": "公式Xを見る"
+    },
+    {
+      "slug": "zero-frontier-encore-finale",
+      "date": "2026.11.29",
+      "category": "event",
+      "label": "公演",
+      "title": "初のワールドツアー完走｜仁川アンコール公演を開催",
+      "text": "11月27日〜29日に仁川・INSPIRE ARENAでアンコール公演を開催し、初のワールドツアー「EPISODE 1: ZERO FRONTIER」が完走しました。",
+      "image": "assets/news/zero-frontier-tour.jpg",
+      "sourceLink": "fan-services.html#tour",
+      "sourceLabel": "公演情報を見る"
+    },
+    {
+      "slug": "strange-muse-release",
+      "date": "2026.10.19",
+      "category": "release",
+      "label": "RELEASE",
+      "title": "NMIXX 6th EP「Strange Muse」リリース",
+      "text": "6th EP「Strange Muse」をリリース。タイトル曲「Birthday Wish」と、デビュー初のユニット曲3曲を含む全6曲を収録しています。",
+      "image": "assets/group/nmixx-group-wide.jpg",
+      "sourceLink": "discography.html#strange-muse",
+      "sourceLabel": "作品情報を見る"
+    },
+    {
+      "slug": "tma-2026-sound-of-the-year",
+      "date": "2026.09.19",
+      "category": "record",
+      "label": "記録",
+      "title": "「2026 TMA」でSOUND OF THE YEAR受賞、初の大賞",
+      "text": "釜山で開催された「2026 THE FACT MUSIC AWARDS」で、大賞部門「SOUND OF THE YEAR」と「ARTIST OF THE YEAR」を受賞しました。",
+      "image": "assets/group/nmixx-group.jpg",
+      "sourceLink": "https://x.com/NMIXX_official",
+      "sourceLabel": "公式Xを見る"
+    },
     {
       "slug": "n-mixx-store-benefits-venue-lucky-draw",
       "date": "2026.08.02",

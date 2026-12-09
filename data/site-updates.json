@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-08-02T09:10:00+09:00",
+  "generatedAt": "2026-12-09T15:24:01+09:00",
   "source": "repository-json",
   "items": [
+    {
+      "date": "2026-12-09",
+      "title": "最新情報を2026年12月分まで更新",
+      "description": "2026年9月〜12月のニュース、スケジュール、ディスコグラフィ、MVを追加しました（Strange Muse、A Christmas Voyage、N=MIXX、日本デビューショーケースなど）。",
+      "commit": "",
+      "files": [
+        "data/news.json",
+        "data/schedule.json",
+        "data/discography.json",
+        "data/mv.json"
+      ]
+    },
     {
       "date": "2026-08-02",
       "title": "日本活動最新情報の記事を追加",
