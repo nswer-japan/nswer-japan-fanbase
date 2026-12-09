@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T15:24:01+09:00",
+  "generatedAt": "2026-12-09T15:50:00+09:00",
   "source": "repository-json",
   "categories": [
     {
@@ -57,16 +57,16 @@
         "Blue Valentine",
         "Birthday Wish"
       ],
-      "appleMusic": "",
-      "spotify": "",
-      "lineMusic": "",
+      "appleMusic": "https://music.apple.com/jp/album/6825716862",
+      "spotify": "https://open.spotify.com/album/50I1cpBcZhpWm7RsEqlgTS",
+      "lineMusic": "https://music.line.me/launch?target=album&item=mb00000000060f8a57&cc=JP&v=1",
       "youtube": "https://www.youtube.com/watch?v=jwlSPAfyjgQ",
       "purchase": "",
       "cover": "",
       "order": 180,
       "published": true,
-      "officialLink": "",
-      "youtubeMusic": ""
+      "officialLink": "https://nmixxjp.lnk.to/NequalMIXX",
+      "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_kqlwDSVQ6R3q-eofQlyHVE9AyqeDMBErI"
     },
     {
       "anchor": "a-christmas-voyage",
@@ -87,8 +87,8 @@
         "Funky Glitter Christmas (Reboot Ver.)",
         "Funky Glitter Christmas (Band Ver.)"
       ],
-      "appleMusic": "",
-      "spotify": "",
+      "appleMusic": "https://music.apple.com/us/album/winter-special-album-ep/6839091327",
+      "spotify": "https://open.spotify.com/album/5AwFJxYDwYjpQuf9sCU3Da",
       "lineMusic": "",
       "youtube": "",
       "purchase": "",
@@ -117,16 +117,16 @@
         "Hot 'n Unbothered (SULLYOON, BAE)",
         "WHIP (JIWOO, KYUJIN)"
       ],
-      "appleMusic": "",
-      "spotify": "",
+      "appleMusic": "https://music.apple.com/us/album/strange-muse-ep/6812956002",
+      "spotify": "https://open.spotify.com/album/68dI3yXiCXbAHRbW2T09Uy",
       "lineMusic": "",
       "youtube": "https://www.youtube.com/watch?v=roHWN9fL2SM",
       "purchase": "",
       "cover": "",
       "order": 160,
       "published": true,
-      "officialLink": "",
-      "youtubeMusic": ""
+      "officialLink": "https://nmixx.lnk.to/StrangeMuse",
+      "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_kvJwvc4hhzQt3Dm_7L_2Q9iEvPMDQQHNc"
     },
     {
       "anchor": "caution",

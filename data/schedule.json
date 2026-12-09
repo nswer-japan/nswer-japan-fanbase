@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T15:24:01+09:00",
+  "generatedAt": "2026-12-09T15:50:00+09:00",
   "source": "repository-json",
   "events": [
     {
@@ -447,6 +447,20 @@
       "description": "日本デビューショーケース名古屋公演。",
       "link": "",
       "linkLabel": "",
+      "image": "",
+      "source": "repository"
+    },
+    {
+      "id": "sbs-gayo-daejeon-2026",
+      "title": "2026 SBS歌謡大祭典 DAY1 / KINTEX（京畿道・一山）",
+      "date": "2026-12-24",
+      "start": "",
+      "end": "",
+      "category": "event",
+      "type": "LIVE",
+      "description": "SBS歌謡大祭典30周年。NMIXXはDAY1（12月24日）に出演（SBS公式発表）。会場は一山KINTEX。",
+      "link": "https://news.sbs.co.kr/news/endPage.do?newsId=N1008837439",
+      "linkLabel": "SBS公式発表",
       "image": "",
       "source": "repository"
     }
