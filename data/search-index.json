@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T15:25:45.978287+09:00",
+  "generatedAt": "2026-12-09T15:40:06.239040+09:00",
   "items": [
     {
       "type": "page",
@@ -326,7 +326,7 @@
       "title": "N=MIXX",
       "summary": "日本デビューベストアルバム。代表曲6曲の日本語バージョンとオリジナルバージョンの全12曲を収録。",
       "url": "discography.html#n-mixx",
-      "keywords": "n-mixx n-mixx N=MIXX 2026-12-09 full Japan Debut Best Album NEW JAPAN DEBUT BEST ALBUM Best Album 日本デビューベストアルバム。代表曲6曲の日本語バージョンとオリジナルバージョンの全12曲を収録。    https://www.youtube.com/watch?v=jwlSPAfyjgQ   180 True  ",
+      "keywords": "n-mixx n-mixx N=MIXX 2026-12-09 full Japan Debut Best Album NEW JAPAN DEBUT BEST ALBUM Best Album 日本デビューベストアルバム。代表曲6曲の日本語バージョンとオリジナルバージョンの全12曲を収録。 https://music.apple.com/jp/album/6825716862 https://open.spotify.com/album/50I1cpBcZhpWm7RsEqlgTS https://music.line.me/launch?target=album&item=mb00000000060f8a57&cc=JP&v=1 https://www.youtube.com/watch?v=jwlSPAfyjgQ   180 True https://nmixxjp.lnk.to/NequalMIXX https://music.youtube.com/playlist?list=OLAK5uy_kqlwDSVQ6R3q-eofQlyHVE9AyqeDMBErI",
       "image": "assets/group/nmixx-group.jpg"
     },
     {
@@ -334,7 +334,7 @@
       "title": "A Christmas Voyage",
       "summary": "初期楽曲の6人バージョン（Reboot Ver.）など全6曲を収録したウィンタースペシャルアルバム。",
       "url": "discography.html#a-christmas-voyage",
-      "keywords": "a-christmas-voyage a-christmas-voyage A Christmas Voyage 2026-12-07 digital Winter Special Album  Winter Special Album Digital Album 初期楽曲の6人バージョン（Reboot Ver.）など全6曲を収録したウィンタースペシャルアルバム。       170 True  ",
+      "keywords": "a-christmas-voyage a-christmas-voyage A Christmas Voyage 2026-12-07 digital Winter Special Album  Winter Special Album Digital Album 初期楽曲の6人バージョン（Reboot Ver.）など全6曲を収録したウィンタースペシャルアルバム。 https://music.apple.com/us/album/winter-special-album-ep/6839091327 https://open.spotify.com/album/5AwFJxYDwYjpQuf9sCU3Da     170 True  ",
       "image": "assets/group/nmixx-group.jpg"
     },
     {
@@ -342,7 +342,7 @@
       "title": "Strange Muse",
       "summary": "タイトル曲「Birthday Wish」と、デビュー初のユニット曲3曲を含む全6曲。",
       "url": "discography.html#strange-muse",
-      "keywords": "strange-muse strange-muse Strange Muse 2026-10-19 mini 6th EP  6th EP 6th EP タイトル曲「Birthday Wish」と、デビュー初のユニット曲3曲を含む全6曲。    https://www.youtube.com/watch?v=roHWN9fL2SM   160 True  ",
+      "keywords": "strange-muse strange-muse Strange Muse 2026-10-19 mini 6th EP  6th EP 6th EP タイトル曲「Birthday Wish」と、デビュー初のユニット曲3曲を含む全6曲。 https://music.apple.com/us/album/strange-muse-ep/6812956002 https://open.spotify.com/album/68dI3yXiCXbAHRbW2T09Uy  https://www.youtube.com/watch?v=roHWN9fL2SM   160 True https://nmixx.lnk.to/StrangeMuse https://music.youtube.com/playlist?list=OLAK5uy_kvJwvc4hhzQt3Dm_7L_2Q9iEvPMDQQHNc",
       "image": "assets/group/nmixx-group.jpg"
     },
     {
@@ -695,6 +695,14 @@
       "summary": "日本デビューショーケース名古屋公演。",
       "url": "schedule.html#japan-debut-showcase-nagoya-2",
       "keywords": "japan-debut-showcase-nagoya-2 NMIXX JAPAN DEBUT SHOWCASE \"N=MIXX\" / Nagoya / クロコくんホール（旧日本ガイシホール） 2026-12-13   event LIVE 日本デビューショーケース名古屋公演。    repository",
+      "image": "assets/group/nmixx-group.jpg"
+    },
+    {
+      "type": "schedule",
+      "title": "2026 SBS歌謡大祭典 DAY1 / KINTEX（京畿道・一山）",
+      "summary": "SBS歌謡大祭典30周年。NMIXXはDAY1（12月24日）に出演（SBS公式発表）。会場は一山KINTEX。",
+      "url": "schedule.html#sbs-gayo-daejeon-2026",
+      "keywords": "sbs-gayo-daejeon-2026 2026 SBS歌謡大祭典 DAY1 / KINTEX（京畿道・一山） 2026-12-24   event LIVE SBS歌謡大祭典30周年。NMIXXはDAY1（12月24日）に出演（SBS公式発表）。会場は一山KINTEX。 https://news.sbs.co.kr/news/endPage.do?newsId=N1008837439 SBS公式発表  repository",
       "image": "assets/group/nmixx-group.jpg"
     }
   ]
