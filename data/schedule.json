@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T15:50:00+09:00",
+  "generatedAt": "2026-12-12T19:28:17+09:00",
   "source": "repository-json",
   "events": [
     {
@@ -445,6 +445,20 @@
       "category": "event",
       "type": "LIVE",
       "description": "日本デビューショーケース名古屋公演。",
+      "link": "",
+      "linkLabel": "",
+      "image": "",
+      "source": "repository"
+    },
+    {
+      "id": "kbs-gayo-festival-2026",
+      "title": "2026 KBS歌謡祭",
+      "date": "2026-12-18",
+      "start": "2026-12-18T20:30:00+09:00",
+      "end": "2026-12-18T23:30:00+09:00",
+      "category": "event",
+      "type": "LIVE",
+      "description": "KBS歌謡祭にNMIXXが出演します。20:30〜23:30、Hulu／KBS Worldで放送されます。",
       "link": "",
       "linkLabel": "",
       "image": "",
