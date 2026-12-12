@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T18:54:40.824331+09:00",
+  "generatedAt": "2026-12-12T19:38:33.155872+09:00",
   "items": [
     {
       "type": "page",
@@ -695,6 +695,14 @@
       "summary": "日本デビューショーケース名古屋公演。",
       "url": "schedule.html#japan-debut-showcase-nagoya-2",
       "keywords": "japan-debut-showcase-nagoya-2 NMIXX JAPAN DEBUT SHOWCASE \"N=MIXX\" / Nagoya / クロコくんホール（旧日本ガイシホール） 2026-12-13   event LIVE 日本デビューショーケース名古屋公演。    repository",
+      "image": "assets/group/nmixx-group.jpg"
+    },
+    {
+      "type": "schedule",
+      "title": "2026 KBS歌謡祭",
+      "summary": "KBS歌謡祭にNMIXXが出演します。20:30〜23:30、Hulu／KBS Worldで放送されます。",
+      "url": "schedule.html#kbs-gayo-festival-2026",
+      "keywords": "kbs-gayo-festival-2026 2026 KBS歌謡祭 2026-12-18 2026-12-18T20:30:00+09:00 2026-12-18T23:30:00+09:00 event LIVE KBS歌謡祭にNMIXXが出演します。20:30〜23:30、Hulu／KBS Worldで放送されます。    repository",
       "image": "assets/group/nmixx-group.jpg"
     },
     {
