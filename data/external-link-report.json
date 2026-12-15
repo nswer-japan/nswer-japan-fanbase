@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T06:28:08Z",
-  "startedAt": "2026-12-08T06:28:06Z",
-  "elapsedSeconds": 2.29,
+  "generatedAt": "2026-12-15T14:42:31Z",
+  "startedAt": "2026-12-15T14:42:28Z",
+  "elapsedSeconds": 2.73,
   "summary": {
-    "checked": 31,
-    "ok": 29,
-    "warning": 1,
+    "checked": 33,
+    "ok": 28,
+    "warning": 4,
     "broken": 1,
-    "hosts": 14
+    "hosts": 15
   },
   "services": [
     {
@@ -18,6 +18,14 @@
       "ok": 0,
       "warning": 0,
       "broken": 1
+    },
+    {
+      "key": "x",
+      "label": "X",
+      "checked": 3,
+      "ok": 0,
+      "warning": 3,
+      "broken": 0
     },
     {
       "key": "instagram",
@@ -30,8 +38,8 @@
     {
       "key": "other",
       "label": "analytics.google.com",
-      "checked": 10,
-      "ok": 10,
+      "checked": 12,
+      "ok": 12,
       "warning": 0,
       "broken": 0
     },
@@ -48,14 +56,6 @@
       "label": "TikTok",
       "checked": 1,
       "ok": 1,
-      "warning": 0,
-      "broken": 0
-    },
-    {
-      "key": "x",
-      "label": "X",
-      "checked": 3,
-      "ok": 3,
       "warning": 0,
       "broken": 0
     },
@@ -121,6 +121,80 @@
       ]
     },
     {
+      "url": "https://x.com/JYPJAPAN_NMIXX",
+      "normalizedUrl": "https://x.com/JYPJAPAN_NMIXX",
+      "finalUrl": "https://x.com/JYPJAPAN_NMIXX",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "warning",
+      "httpStatus": 403,
+      "message": "HTTP 403（自動確認が制限されています）",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/official-links.json",
+          "line": 36,
+          "label": "NMIXX Japan X"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/NMIXX_official",
+      "normalizedUrl": "https://x.com/NMIXX_official",
+      "finalUrl": "https://x.com/NMIXX_official",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "warning",
+      "httpStatus": 403,
+      "message": "HTTP 403（自動確認が制限されています）",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "articles/aaa-2026-three-crowns.html",
+          "line": 73,
+          "label": "公式Xを見る ↗"
+        },
+        {
+          "file": "articles/tma-2026-sound-of-the-year.html",
+          "line": 73,
+          "label": "公式Xを見る ↗"
+        },
+        {
+          "file": "data/news.json",
+          "line": 35,
+          "label": "「AAA 2026」で大賞含む3冠達成"
+        },
+        {
+          "file": "data/official-links.json",
+          "line": 10,
+          "label": "NMIXX Official X"
+        },
+        {
+          "file": "index.html",
+          "line": 153,
+          "label": "Official X"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/WE_NMIXX",
+      "normalizedUrl": "https://x.com/WE_NMIXX",
+      "finalUrl": "https://x.com/WE_NMIXX",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "warning",
+      "httpStatus": 403,
+      "message": "HTTP 403（自動確認が制限されています）",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/official-links.json",
+          "line": 23,
+          "label": "WE NMIXX"
+        }
+      ]
+    },
+    {
       "url": "https://analytics.google.com/",
       "normalizedUrl": "https://analytics.google.com/",
       "finalUrl": "https://analytics.google.com/analytics/web/",
@@ -153,6 +227,24 @@
           "file": "data/official-links.json",
           "line": 114,
           "label": "NSWER JAPAN MOBILE"
+        }
+      ]
+    },
+    {
+      "url": "https://news.sbs.co.kr/news/endPage.do?newsId=N1008837439",
+      "normalizedUrl": "https://news.sbs.co.kr/news/endPage.do?newsId=N1008837439",
+      "finalUrl": "https://news.sbs.co.kr/news/endPage.do?newsId=N1008837439",
+      "service": "news.sbs.co.kr",
+      "serviceKey": "other",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/schedule.json",
+          "line": 476,
+          "label": "2026 SBS歌謡大祭典 DAY1 / KINTEX（京畿道・一山）"
         }
       ]
     },
@@ -228,7 +320,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 12,
+          "line": 78,
           "label": "NMIXX日本活動に関する最新情報まとめ｜『N=MIXX』店舗別特典・会場CD販売・ONLINE LUCKY DRAW"
         }
       ]
@@ -362,61 +454,20 @@
       ]
     },
     {
-      "url": "https://x.com/JYPJAPAN_NMIXX",
-      "normalizedUrl": "https://x.com/JYPJAPAN_NMIXX",
-      "finalUrl": "https://x.com/JYPJAPAN_NMIXX",
-      "service": "X",
-      "serviceKey": "x",
+      "url": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
+      "normalizedUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
+      "finalUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
+      "service": "www.soompi.com",
+      "serviceKey": "other",
       "status": "ok",
       "httpStatus": 200,
       "message": "HTTP 200",
       "method": "http-get",
       "sources": [
         {
-          "file": "data/official-links.json",
-          "line": 36,
-          "label": "NMIXX Japan X"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/NMIXX_official",
-      "normalizedUrl": "https://x.com/NMIXX_official",
-      "finalUrl": "https://x.com/NMIXX_official",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/official-links.json",
-          "line": 10,
-          "label": "NMIXX Official X"
-        },
-        {
-          "file": "index.html",
-          "line": 153,
-          "label": "Official X"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/WE_NMIXX",
-      "normalizedUrl": "https://x.com/WE_NMIXX",
-      "finalUrl": "https://x.com/WE_NMIXX",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/official-links.json",
-          "line": 23,
-          "label": "WE NMIXX"
+          "file": "data/schedule.json",
+          "line": 490,
+          "label": "2026 MBC歌謡大祭典〈SHOUT OUT〉"
         }
       ]
     },
