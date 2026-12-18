@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:53:00+09:00",
+  "generatedAt": "2026-12-18T08:50:39+09:00",
   "source": "repository-json",
   "events": [
     {
@@ -475,6 +475,20 @@
       "description": "SBS歌謡大祭典30周年。NMIXXはDAY1（12月24日）に出演（SBS公式発表）。会場は一山KINTEX。",
       "link": "https://news.sbs.co.kr/news/endPage.do?newsId=N1008837439",
       "linkLabel": "SBS公式発表",
+      "image": "",
+      "source": "repository"
+    },
+    {
+      "id": "k-wonder-concert-taipei-2026",
+      "title": "2026 K-WONDER CONCERT〈Band Stage〉IN TAIPEI / NTSUアリーナ（林口体育館）",
+      "date": "2026-12-27",
+      "start": "2026-12-27T19:30:00+09:00",
+      "end": "",
+      "category": "event",
+      "type": "LIVE",
+      "description": "台湾・桃園のNTSUアリーナ（林口体育館）で開催される合同コンサートにNMIXXが出演します。開演は台湾時間18:30（日本時間19:30）。DAY6、QWERと出演し、Hi-Fi Un!cornがオープニングを務めます。",
+      "link": "https://www.kpopscope.com/articol/k-wonder-band-stage-day6-nmixx-qwer-taoyuan-27-decembrie-2026-bilete?lang=ja",
+      "linkLabel": "記事を見る",
       "image": "",
       "source": "repository"
     },
