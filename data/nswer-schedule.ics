@@ -269,6 +269,22 @@ SUMMARY:2026 KBS歌謡祭
 DESCRIPTION:KBS歌謡祭にNMIXXが出演します。19:00〜23:30、Hulu／KBS Worldで放送されます。
 END:VEVENT
 BEGIN:VEVENT
+UID:n-mixx-release-event-tokyo-2026@nswerjapan.jp
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261219
+SUMMARY:『N=MIXX』発売記念リリースイベント / 東京ビッグサイト東1ホール
+DESCRIPTION:日本デビューベストアルバム『N=MIXX』購入者向けリリースイベント。全員サイン会（撮影付）・集合写真撮影会・メンバー個別2ショット撮影会・メンバー個別トレーディングカードお渡し会（受付15:30〜16:15）。
+END:VEVENT
+BEGIN:VEVENT
+UID:n-mixx-release-event-osaka-2026@nswerjapan.jp
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261220
+SUMMARY:『N=MIXX』発売記念リリースイベント / インテックス大阪3号館
+DESCRIPTION:日本デビューベストアルバム『N=MIXX』購入者向けリリースイベント。全員サイン会（撮影付）・集合写真撮影会・メンバー個別2ショット撮影会・メンバー個別トレーディングカードお渡し会（受付13:30〜14:15）。
+END:VEVENT
+BEGIN:VEVENT
 UID:sbs-gayo-daejeon-2026@nswerjapan.jp
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261224
