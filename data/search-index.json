@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:25:19.014675+09:00",
+  "generatedAt": "2026-12-19T08:55:20.819622+09:00",
   "items": [
     {
       "type": "page",
@@ -703,6 +703,22 @@
       "summary": "KBS歌謡祭にNMIXXが出演します。19:00〜23:30、Hulu／KBS Worldで放送されます。",
       "url": "schedule.html#kbs-gayo-festival-2026",
       "keywords": "kbs-gayo-festival-2026 2026 KBS歌謡祭 2026-12-18 2026-12-18T19:00:00+09:00 2026-12-18T23:30:00+09:00 event LIVE KBS歌謡祭にNMIXXが出演します。19:00〜23:30、Hulu／KBS Worldで放送されます。    repository",
+      "image": "assets/group/nmixx-group.jpg"
+    },
+    {
+      "type": "schedule",
+      "title": "『N=MIXX』発売記念リリースイベント / 東京ビッグサイト東1ホール",
+      "summary": "日本デビューベストアルバム『N=MIXX』購入者向けリリースイベント。全員サイン会（撮影付）・集合写真撮影会・メンバー個別2ショット撮影会・メンバー個別トレーディングカードお渡し会（受付15:30〜16:15）。",
+      "url": "schedule.html#n-mixx-release-event-tokyo-2026",
+      "keywords": "n-mixx-release-event-tokyo-2026 『N=MIXX』発売記念リリースイベント / 東京ビッグサイト東1ホール 2026-12-19   event LIVE 日本デビューベストアルバム『N=MIXX』購入者向けリリースイベント。全員サイン会（撮影付）・集合写真撮影会・メンバー個別2ショット撮影会・メンバー個別トレーディングカードお渡し会（受付15:30〜16:15）。 https://nmixxjapan.com/s/222o/news/detail/10037 公式案内を見る  repository",
+      "image": "assets/group/nmixx-group.jpg"
+    },
+    {
+      "type": "schedule",
+      "title": "『N=MIXX』発売記念リリースイベント / インテックス大阪3号館",
+      "summary": "日本デビューベストアルバム『N=MIXX』購入者向けリリースイベント。全員サイン会（撮影付）・集合写真撮影会・メンバー個別2ショット撮影会・メンバー個別トレーディングカードお渡し会（受付13:30〜14:15）。",
+      "url": "schedule.html#n-mixx-release-event-osaka-2026",
+      "keywords": "n-mixx-release-event-osaka-2026 『N=MIXX』発売記念リリースイベント / インテックス大阪3号館 2026-12-20   event LIVE 日本デビューベストアルバム『N=MIXX』購入者向けリリースイベント。全員サイン会（撮影付）・集合写真撮影会・メンバー個別2ショット撮影会・メンバー個別トレーディングカードお渡し会（受付13:30〜14:15）。 https://nmixxjapan.com/s/222o/news/detail/10037 公式案内を見る  repository",
       "image": "assets/group/nmixx-group.jpg"
     },
     {
